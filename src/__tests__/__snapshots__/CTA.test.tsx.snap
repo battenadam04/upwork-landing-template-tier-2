@@ -1,0 +1,72 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`CTA - matches snapshot 1`] = `
+<div>
+  <div
+    class="css-f3cs1y"
+  >
+    <div
+      class="css-qe57yz"
+    />
+    <div
+      class="css-pxpcka"
+    />
+    <div
+      class="css-pcoafh"
+    >
+      <div
+        class="chakra-stack css-6vt6jy"
+      >
+        <div
+          class="chakra-stack css-o51fhk"
+        >
+          <div
+            class="css-1tq00ko"
+          >
+            🚀
+          </div>
+          <h2
+            class="chakra-heading css-wf3e16"
+          >
+            Launch Your Project Today
+          </h2>
+          <p
+            class="chakra-text css-pq5rza"
+          >
+            Get started with our modern, production-ready template. No configuration needed. Everything is pre-configured and ready for customization.
+          </p>
+        </div>
+        <div
+          class="chakra-stack css-1mnzvz9"
+        >
+          <a
+            class="chakra-button css-1e1x7h6"
+            href="#pricing"
+          >
+            Get Started Now
+          </a>
+          <button
+            class="chakra-button css-rpttyk"
+            type="button"
+          >
+            View Pricing
+          </button>
+        </div>
+        <div
+          class="css-1kixd73"
+        >
+          <p
+            class="chakra-text css-1si7183"
+          >
+            ✨ Free to start • No credit card required • Deploy in minutes
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+  <span
+    hidden=""
+    id="__chakra_env"
+  />
+</div>
+`;

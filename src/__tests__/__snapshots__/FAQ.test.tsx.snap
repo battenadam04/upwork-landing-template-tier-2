@@ -1,0 +1,90 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`FAQ - matches snapshot (collapsed) 1`] = `
+<div>
+  <div
+    class="css-119lxd"
+    id="faq"
+  >
+    <div
+      class="css-7we922"
+    >
+      <h2
+        class="chakra-heading css-15cs5ei"
+      >
+        Frequently Asked Questions
+      </h2>
+      <p
+        class="chakra-text css-10bua08"
+      >
+        Find answers to common questions about the template
+      </p>
+      <div
+        class="chakra-stack css-17b8f7l"
+      >
+        <div
+          class="css-xdq3z8"
+        >
+          <button
+            class="chakra-button css-11b6k06"
+            type="button"
+          >
+            <p
+              class="chakra-text css-0"
+            >
+              Is this template free?
+            </p>
+            <span
+              class="css-9n57in"
+            >
+              ▼
+            </span>
+          </button>
+        </div>
+        <div
+          class="css-xdq3z8"
+        >
+          <button
+            class="chakra-button css-11b6k06"
+            type="button"
+          >
+            <p
+              class="chakra-text css-0"
+            >
+              Which technologies are used?
+            </p>
+            <span
+              class="css-9n57in"
+            >
+              ▼
+            </span>
+          </button>
+        </div>
+        <div
+          class="css-xdq3z8"
+        >
+          <button
+            class="chakra-button css-11b6k06"
+            type="button"
+          >
+            <p
+              class="chakra-text css-0"
+            >
+              Can I customize the styles?
+            </p>
+            <span
+              class="css-9n57in"
+            >
+              ▼
+            </span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+  <span
+    hidden=""
+    id="__chakra_env"
+  />
+</div>
+`;

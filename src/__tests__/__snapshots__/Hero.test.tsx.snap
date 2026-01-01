@@ -1,0 +1,48 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`Hero - matches snapshot 1`] = `
+<div>
+  <div
+    class="css-tvng71"
+  >
+    <div
+      class="css-ogk94x"
+    >
+      <div
+        class="chakra-stack css-o51fhk"
+      >
+        <h1
+          class="chakra-heading css-brojz0"
+        >
+          Build faster with our template
+        </h1>
+        <p
+          class="chakra-text css-44v0tv"
+        >
+          A lightweight, responsive landing template built with Vite, React, Tailwind and Chakra UI — perfect for launching your next project.
+        </p>
+        <div
+          class="chakra-stack css-17xvya7"
+        >
+          <a
+            class="chakra-button css-6778r5"
+            href="#pricing"
+          >
+            Get started
+          </a>
+          <a
+            class="chakra-button css-6oc3xp"
+            href="#features"
+          >
+            Learn more
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+  <span
+    hidden=""
+    id="__chakra_env"
+  />
+</div>
+`;

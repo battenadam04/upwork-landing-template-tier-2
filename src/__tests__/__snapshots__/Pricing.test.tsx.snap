@@ -1,0 +1,165 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`Pricing - matches snapshot 1`] = `
+<div>
+  <div
+    class="css-4guj14"
+    id="pricing"
+  >
+    <div
+      class="css-7we922"
+    >
+      <h2
+        class="chakra-heading css-15cs5ei"
+      >
+        Simple, Transparent Pricing
+      </h2>
+      <p
+        class="chakra-text css-1wk0fo5"
+      >
+        Choose the perfect plan for your needs
+      </p>
+      <div
+        class="css-1pu8s7e"
+      >
+        <div
+          class="chakra-stack css-1hd50ry"
+        >
+          <div
+            class="css-0"
+          >
+            <h3
+              class="chakra-heading css-6rl4if"
+            >
+              Starter
+            </h3>
+            <p
+              class="chakra-text css-7ra3va"
+            >
+              $0
+            </p>
+            <ul
+              class="chakra-stack css-1e4owhk"
+            >
+              <li
+                class="chakra-text css-1pahln7"
+              >
+                ✓ 
+                Single project
+              </li>
+              <li
+                class="chakra-text css-1pahln7"
+              >
+                ✓ 
+                Community support
+              </li>
+            </ul>
+          </div>
+          <button
+            class="chakra-button css-1jyy3am"
+            type="button"
+          >
+            Choose Plan
+          </button>
+        </div>
+        <div
+          class="chakra-stack css-1hd50ry"
+        >
+          <div
+            class="css-0"
+          >
+            <h3
+              class="chakra-heading css-6rl4if"
+            >
+              Pro
+            </h3>
+            <p
+              class="chakra-text css-7ra3va"
+            >
+              $12/mo
+            </p>
+            <ul
+              class="chakra-stack css-1e4owhk"
+            >
+              <li
+                class="chakra-text css-1pahln7"
+              >
+                ✓ 
+                Multiple projects
+              </li>
+              <li
+                class="chakra-text css-1pahln7"
+              >
+                ✓ 
+                Email support
+              </li>
+              <li
+                class="chakra-text css-1pahln7"
+              >
+                ✓ 
+                Custom domain
+              </li>
+            </ul>
+          </div>
+          <button
+            class="chakra-button css-1jyy3am"
+            type="button"
+          >
+            Choose Plan
+          </button>
+        </div>
+        <div
+          class="chakra-stack css-1hd50ry"
+        >
+          <div
+            class="css-0"
+          >
+            <h3
+              class="chakra-heading css-6rl4if"
+            >
+              Business
+            </h3>
+            <p
+              class="chakra-text css-7ra3va"
+            >
+              $49/mo
+            </p>
+            <ul
+              class="chakra-stack css-1e4owhk"
+            >
+              <li
+                class="chakra-text css-1pahln7"
+              >
+                ✓ 
+                Team seats
+              </li>
+              <li
+                class="chakra-text css-1pahln7"
+              >
+                ✓ 
+                Priority support
+              </li>
+              <li
+                class="chakra-text css-1pahln7"
+              >
+                ✓ 
+                SLA
+              </li>
+            </ul>
+          </div>
+          <button
+            class="chakra-button css-1jyy3am"
+            type="button"
+          >
+            Choose Plan
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+  <span
+    hidden=""
+    id="__chakra_env"
+  />
+</div>
+`;

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none">
+  <defs>
+    <linearGradient id="grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#14b8a6;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#06b6d4;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <!-- Browser window frame -->
+  <rect x="10" y="10" width="80" height="80" rx="8" fill="url(#grad)" stroke="none"/>
+  <!-- Browser header -->
+  <rect x="10" y="10" width="80" height="16" rx="8" fill="#0d9488"/>
+  <!-- Address bar dots -->
+  <circle cx="16" cy="18" r="1.5" fill="white" opacity="0.6"/>
+  <circle cx="22" cy="18" r="1.5" fill="white" opacity="0.6"/>
+  <circle cx="28" cy="18" r="1.5" fill="white" opacity="0.6"/>
+  <!-- Page content indicator -->
+  <rect x="15" y="32" width="30" height="3" rx="1.5" fill="white" opacity="0.8"/>
+  <rect x="15" y="40" width="50" height="2" rx="1" fill="white" opacity="0.6"/>
+  <rect x="15" y="46" width="50" height="2" rx="1" fill="white" opacity="0.6"/>
+  <rect x="15" y="52" width="40" height="2" rx="1" fill="white" opacity="0.6"/>
+  <!-- Accent element -->
+  <circle cx="70" cy="65" r="8" fill="white" opacity="0.2"/>
+</svg>

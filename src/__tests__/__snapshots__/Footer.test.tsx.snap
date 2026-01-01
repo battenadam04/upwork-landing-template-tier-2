@@ -1,0 +1,279 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`Footer - matches snapshot 1`] = `
+<div>
+  <footer
+    class="css-kq7i8d"
+  >
+    <div
+      class="css-tr4yts"
+    >
+      <div
+        class="css-trkwyo"
+      >
+        <div
+          class="css-me32lj"
+        >
+          <div
+            class="chakra-stack css-1cggwyz"
+          >
+            <h3
+              class="chakra-heading css-1at26de"
+            >
+              Stay Updated
+            </h3>
+            <p
+              class="chakra-text css-mn4vs6"
+            >
+              Get the latest templates, updates, and exclusive offers delivered to your inbox.
+            </p>
+            <div
+              class="chakra-stack css-18ynih0"
+            >
+              <input
+                class="chakra-input css-1u9penl"
+                placeholder="Enter your email"
+              />
+              <button
+                class="chakra-button css-f29v9k"
+                type="button"
+              >
+                Subscribe
+              </button>
+            </div>
+          </div>
+        </div>
+        <div
+          class="css-1s9h98g"
+        >
+          <div
+            class="css-eovhoo"
+          >
+            <div
+              class="chakra-stack css-1cggwyz"
+            >
+              <h4
+                class="chakra-heading css-zkqtio"
+              >
+                Product
+              </h4>
+              <div
+                class="chakra-stack css-kzjxsw"
+              >
+                <a
+                  class="chakra-link css-1kie072"
+                  href="#features"
+                >
+                  Features
+                </a>
+                <a
+                  class="chakra-link css-1kie072"
+                  href="#pricing"
+                >
+                  Pricing
+                </a>
+                <a
+                  class="chakra-link css-1kie072"
+                  href="#"
+                >
+                  Download
+                </a>
+                <a
+                  class="chakra-link css-1kie072"
+                  href="#"
+                >
+                  Changelog
+                </a>
+              </div>
+            </div>
+            <div
+              class="chakra-stack css-1cggwyz"
+            >
+              <h4
+                class="chakra-heading css-zkqtio"
+              >
+                Resources
+              </h4>
+              <div
+                class="chakra-stack css-kzjxsw"
+              >
+                <a
+                  class="chakra-link css-1kie072"
+                  href="#"
+                >
+                  Documentation
+                </a>
+                <a
+                  class="chakra-link css-1kie072"
+                  href="#"
+                >
+                  Tutorials
+                </a>
+                <a
+                  class="chakra-link css-1kie072"
+                  href="#"
+                >
+                  Blog
+                </a>
+                <a
+                  class="chakra-link css-1kie072"
+                  href="#"
+                >
+                  API Docs
+                </a>
+              </div>
+            </div>
+            <div
+              class="chakra-stack css-1cggwyz"
+            >
+              <h4
+                class="chakra-heading css-zkqtio"
+              >
+                Company
+              </h4>
+              <div
+                class="chakra-stack css-kzjxsw"
+              >
+                <a
+                  class="chakra-link css-1kie072"
+                  href="#"
+                >
+                  About Us
+                </a>
+                <a
+                  class="chakra-link css-1kie072"
+                  href="#"
+                >
+                  Careers
+                </a>
+                <a
+                  class="chakra-link css-1kie072"
+                  href="#"
+                >
+                  Press
+                </a>
+                <a
+                  class="chakra-link css-1kie072"
+                  href="#"
+                >
+                  Contact
+                </a>
+              </div>
+            </div>
+            <div
+              class="chakra-stack css-1cggwyz"
+            >
+              <h4
+                class="chakra-heading css-zkqtio"
+              >
+                Support
+              </h4>
+              <div
+                class="chakra-stack css-kzjxsw"
+              >
+                <a
+                  class="chakra-link css-1kie072"
+                  href="#"
+                >
+                  Help Center
+                </a>
+                <a
+                  class="chakra-link css-1kie072"
+                  href="#"
+                >
+                  Community
+                </a>
+                <a
+                  class="chakra-link css-1kie072"
+                  href="#"
+                >
+                  Email Support
+                </a>
+                <a
+                  class="chakra-link css-1kie072"
+                  href="#"
+                >
+                  Status
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <hr
+          aria-orientation="horizontal"
+          class="chakra-divider css-19gooum"
+        />
+        <div
+          class="css-1efr9ka"
+        >
+          <div
+            class="chakra-stack css-kzjxsw"
+          >
+            <p
+              class="chakra-text css-qs00kd"
+            >
+              © 
+              2025
+               Your Company. All rights reserved.
+            </p>
+            <div
+              class="chakra-stack css-3oi9ej"
+            >
+              <a
+                class="chakra-link css-1avj4x0"
+                href="#"
+              >
+                Privacy Policy
+              </a>
+              <a
+                class="chakra-link css-1avj4x0"
+                href="#"
+              >
+                Terms of Service
+              </a>
+              <a
+                class="chakra-link css-1avj4x0"
+                href="#"
+              >
+                Cookie Policy
+              </a>
+            </div>
+          </div>
+          <div
+            class="chakra-stack css-zg985e"
+          >
+            <a
+              class="chakra-link css-18e9kzf"
+              href="#"
+            >
+              Twitter
+            </a>
+            <a
+              class="chakra-link css-18e9kzf"
+              href="#"
+            >
+              GitHub
+            </a>
+            <a
+              class="chakra-link css-18e9kzf"
+              href="#"
+            >
+              Discord
+            </a>
+            <a
+              class="chakra-link css-18e9kzf"
+              href="#"
+            >
+              LinkedIn
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <span
+    hidden=""
+    id="__chakra_env"
+  />
+</div>
+`;

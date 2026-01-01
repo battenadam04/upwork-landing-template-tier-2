@@ -1,0 +1,129 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`HowItWorks - matches snapshot 1`] = `
+<div>
+  <div
+    class="css-4guj14"
+    id="how"
+  >
+    <div
+      class="css-7we922"
+    >
+      <h2
+        class="chakra-heading css-15cs5ei"
+      >
+        How It Works
+      </h2>
+      <p
+        class="chakra-text css-1wk0fo5"
+      >
+        Get your project up and running in three simple steps
+      </p>
+      <div
+        class="chakra-stack css-161h0rn"
+      >
+        <div
+          class="chakra-stack css-p91et0"
+        >
+          <div
+            class="chakra-stack css-dlg6us"
+          >
+            <div
+              class="css-1eieekz"
+            >
+              1
+            </div>
+            <div
+              class="css-1ats1qe"
+            >
+              📦
+            </div>
+          </div>
+          <div
+            class="css-1rr4qq7"
+          >
+            <h3
+              class="chakra-heading css-b3up6g"
+            >
+              Clone & Install
+            </h3>
+            <p
+              class="chakra-text css-kxbgpt"
+            >
+              Get started in seconds. Clone the repository, install dependencies, and you're ready to build.
+            </p>
+          </div>
+        </div>
+        <div
+          class="chakra-stack css-p91et0"
+        >
+          <div
+            class="chakra-stack css-dlg6us"
+          >
+            <div
+              class="css-1eieekz"
+            >
+              2
+            </div>
+            <div
+              class="css-1ats1qe"
+            >
+              🎨
+            </div>
+          </div>
+          <div
+            class="css-1rr4qq7"
+          >
+            <h3
+              class="chakra-heading css-b3up6g"
+            >
+              Customize Your Brand
+            </h3>
+            <p
+              class="chakra-text css-kxbgpt"
+            >
+              Update styles, colors, text, and images to perfectly match your brand identity.
+            </p>
+          </div>
+        </div>
+        <div
+          class="chakra-stack css-p91et0"
+        >
+          <div
+            class="chakra-stack css-dlg6us"
+          >
+            <div
+              class="css-1eieekz"
+            >
+              3
+            </div>
+            <div
+              class="css-1ats1qe"
+            >
+              🚀
+            </div>
+          </div>
+          <div
+            class="css-1rr4qq7"
+          >
+            <h3
+              class="chakra-heading css-b3up6g"
+            >
+              Deploy Everywhere
+            </h3>
+            <p
+              class="chakra-text css-kxbgpt"
+            >
+              Ship to production with Vercel, Netlify, or any hosting provider you prefer.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <span
+    hidden=""
+    id="__chakra_env"
+  />
+</div>
+`;

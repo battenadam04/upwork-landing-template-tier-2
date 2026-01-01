@@ -1,0 +1,90 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`Features - matches snapshot 1`] = `
+<div>
+  <div
+    class="css-hqw9k6"
+    id="features"
+  >
+    <div
+      class="css-7we922"
+    >
+      <h2
+        class="chakra-heading css-15cs5ei"
+      >
+        Powerful Features
+      </h2>
+      <p
+        class="chakra-text css-1wk0fo5"
+      >
+        Everything you need to build and launch your next amazing project
+      </p>
+      <div
+        class="css-1pu8s7e"
+      >
+        <div
+          class="css-i1k2r8"
+        >
+          <div
+            class="css-5rvo3p"
+          >
+            ⚡
+          </div>
+          <h3
+            class="chakra-heading css-1tnz51l"
+          >
+            Lightning Fast
+          </h3>
+          <p
+            class="chakra-text css-kxbgpt"
+          >
+            Vite + TypeScript + Tailwind CSS — pre-configured and ready to go. Build with modern tooling.
+          </p>
+        </div>
+        <div
+          class="css-i1k2r8"
+        >
+          <div
+            class="css-5rvo3p"
+          >
+            📱
+          </div>
+          <h3
+            class="chakra-heading css-1tnz51l"
+          >
+            Fully Responsive
+          </h3>
+          <p
+            class="chakra-text css-kxbgpt"
+          >
+            Mobile-first design that looks stunning on all devices. Accessible components built in.
+          </p>
+        </div>
+        <div
+          class="css-i1k2r8"
+        >
+          <div
+            class="css-5rvo3p"
+          >
+            🎨
+          </div>
+          <h3
+            class="chakra-heading css-1tnz51l"
+          >
+            Highly Customizable
+          </h3>
+          <p
+            class="chakra-text css-kxbgpt"
+          >
+            Easy to extend with your own styles and logic. Change colors, fonts, and layouts effortlessly.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+  <span
+    hidden=""
+    id="__chakra_env"
+  />
+</div>
+`;
