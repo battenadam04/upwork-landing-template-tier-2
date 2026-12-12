@@ -3,7 +3,7 @@
 exports[`HowItWorks - matches snapshot 1`] = `
 <div>
   <div
-    class="css-4guj14"
+    class="css-3zrrfu"
     id="how"
   >
     <div
@@ -23,30 +23,42 @@ exports[`HowItWorks - matches snapshot 1`] = `
         class="chakra-stack css-161h0rn"
       >
         <div
-          class="chakra-stack css-p91et0"
+          class="chakra-stack css-12jo3s7"
         >
           <div
-            class="chakra-stack css-dlg6us"
+            class="css-19di19g"
           >
-            <div
-              class="css-1eieekz"
-            >
-              1
-            </div>
-            <div
-              class="css-1ats1qe"
-            >
-              📦
-            </div>
+            1
           </div>
           <div
             class="css-1rr4qq7"
           >
-            <h3
-              class="chakra-heading css-b3up6g"
+            <div
+              class="chakra-stack css-1bzaj63"
             >
-              Clone & Install
-            </h3>
+              <div
+                class="css-xgwg4a"
+              >
+                <svg
+                  fill="currentColor"
+                  height="1em"
+                  stroke="currentColor"
+                  stroke-width="0"
+                  viewBox="0 0 24 24"
+                  width="1em"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M1 14.5C1 12.1716 2.22429 10.1291 4.06426 8.9812C4.56469 5.044 7.92686 2 12 2C16.0731 2 19.4353 5.044 19.9357 8.9812C21.7757 10.1291 23 12.1716 23 14.5C23 17.9216 20.3562 20.7257 17 20.9811L7 21C3.64378 20.7257 1 17.9216 1 14.5ZM16.8483 18.9868C19.1817 18.8093 21 16.8561 21 14.5C21 12.927 20.1884 11.4962 18.8771 10.6781L18.0714 10.1754L17.9517 9.23338C17.5735 6.25803 15.0288 4 12 4C8.97116 4 6.42647 6.25803 6.0483 9.23338L5.92856 10.1754L5.12288 10.6781C3.81156 11.4962 3 12.927 3 14.5C3 16.8561 4.81833 18.8093 7.1517 18.9868L7.325 19H16.675L16.8483 18.9868ZM13 12H16L12 17L8 12H11V8H13V12Z"
+                  />
+                </svg>
+              </div>
+              <h3
+                class="chakra-heading css-ilt8i0"
+              >
+                Clone & Install
+              </h3>
+            </div>
             <p
               class="chakra-text css-kxbgpt"
             >
@@ -55,30 +67,42 @@ exports[`HowItWorks - matches snapshot 1`] = `
           </div>
         </div>
         <div
-          class="chakra-stack css-p91et0"
+          class="chakra-stack css-12jo3s7"
         >
           <div
-            class="chakra-stack css-dlg6us"
+            class="css-19di19g"
           >
-            <div
-              class="css-1eieekz"
-            >
-              2
-            </div>
-            <div
-              class="css-1ats1qe"
-            >
-              🎨
-            </div>
+            2
           </div>
           <div
             class="css-1rr4qq7"
           >
-            <h3
-              class="chakra-heading css-b3up6g"
+            <div
+              class="chakra-stack css-1bzaj63"
             >
-              Customize Your Brand
-            </h3>
+              <div
+                class="css-xgwg4a"
+              >
+                <svg
+                  fill="currentColor"
+                  height="1em"
+                  stroke="currentColor"
+                  stroke-width="0"
+                  viewBox="0 0 24 24"
+                  width="1em"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M5 4.9967V7.9967H19V4.9967H5ZM4 2.9967H20C20.5523 2.9967 21 3.44442 21 3.9967V8.9967C21 9.54899 20.5523 9.9967 20 9.9967H4C3.44772 9.9967 3 9.54899 3 8.9967V3.9967C3 3.44442 3.44772 2.9967 4 2.9967ZM6 11.9967H12C12.5523 11.9967 13 12.4444 13 12.9967V15.9967H14V21.9967H10V15.9967H11V13.9967H5C4.44772 13.9967 4 13.549 4 12.9967V10.9967H6V11.9967ZM17.7322 13.7289L19.5 11.9612L21.2678 13.7289C22.2441 14.7052 22.2441 16.2882 21.2678 17.2645C20.2915 18.2408 18.7085 18.2408 17.7322 17.2645C16.7559 16.2882 16.7559 14.7052 17.7322 13.7289Z"
+                  />
+                </svg>
+              </div>
+              <h3
+                class="chakra-heading css-ilt8i0"
+              >
+                Customize Your Brand
+              </h3>
+            </div>
             <p
               class="chakra-text css-kxbgpt"
             >
@@ -87,30 +111,42 @@ exports[`HowItWorks - matches snapshot 1`] = `
           </div>
         </div>
         <div
-          class="chakra-stack css-p91et0"
+          class="chakra-stack css-12jo3s7"
         >
           <div
-            class="chakra-stack css-dlg6us"
+            class="css-19di19g"
           >
-            <div
-              class="css-1eieekz"
-            >
-              3
-            </div>
-            <div
-              class="css-1ats1qe"
-            >
-              🚀
-            </div>
+            3
           </div>
           <div
             class="css-1rr4qq7"
           >
-            <h3
-              class="chakra-heading css-b3up6g"
+            <div
+              class="chakra-stack css-1bzaj63"
             >
-              Deploy Everywhere
-            </h3>
+              <div
+                class="css-xgwg4a"
+              >
+                <svg
+                  fill="currentColor"
+                  height="1em"
+                  stroke="currentColor"
+                  stroke-width="0"
+                  viewBox="0 0 24 24"
+                  width="1em"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M4.99958 12.9999C4.99958 7.91198 7.90222 3.5636 11.9996 1.81799C16.0969 3.5636 18.9996 7.91198 18.9996 12.9999C18.9996 13.8229 18.9236 14.6264 18.779 15.4027L20.7194 17.2353C20.8845 17.3913 20.9238 17.6389 20.815 17.8383L18.3196 22.4133C18.1873 22.6557 17.8836 22.7451 17.6412 22.6128C17.5993 22.59 17.5608 22.5612 17.5271 22.5274L15.2925 20.2928C15.1049 20.1053 14.8506 19.9999 14.5854 19.9999H9.41379C9.14857 19.9999 8.89422 20.1053 8.70668 20.2928L6.47209 22.5274C6.27683 22.7227 5.96025 22.7227 5.76498 22.5274C5.73122 22.4937 5.70246 22.4552 5.67959 22.4133L3.18412 17.8383C3.07537 17.6389 3.11464 17.3913 3.27975 17.2353L5.22014 15.4027C5.07551 14.6264 4.99958 13.8229 4.99958 12.9999ZM6.47542 19.6957L7.29247 18.8786C7.85508 18.316 8.61814 17.9999 9.41379 17.9999H14.5854C15.381 17.9999 16.1441 18.316 16.7067 18.8786L17.5237 19.6957L18.5056 17.8955L17.4058 16.8568C16.9117 16.3901 16.6884 15.7045 16.8128 15.0364C16.9366 14.3722 16.9996 13.6911 16.9996 12.9999C16.9996 9.13037 15.0045 5.69965 11.9996 4.04033C8.99462 5.69965 6.99958 9.13037 6.99958 12.9999C6.99958 13.6911 7.06255 14.3722 7.18631 15.0364C7.31078 15.7045 7.08746 16.3901 6.59338 16.8568L5.49353 17.8955L6.47542 19.6957ZM11.9996 12.9999C10.895 12.9999 9.99958 12.1045 9.99958 10.9999C9.99958 9.89537 10.895 8.99994 11.9996 8.99994C13.1041 8.99994 13.9996 9.89537 13.9996 10.9999C13.9996 12.1045 13.1041 12.9999 11.9996 12.9999Z"
+                  />
+                </svg>
+              </div>
+              <h3
+                class="chakra-heading css-ilt8i0"
+              >
+                Deploy Everywhere
+              </h3>
+            </div>
             <p
               class="chakra-text css-kxbgpt"
             >

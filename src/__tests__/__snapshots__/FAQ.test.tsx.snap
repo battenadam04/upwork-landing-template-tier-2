@@ -3,7 +3,7 @@
 exports[`FAQ - matches snapshot (collapsed) 1`] = `
 <div>
   <div
-    class="css-119lxd"
+    class="css-xgdo4u"
     id="faq"
   >
     <div
@@ -20,64 +20,184 @@ exports[`FAQ - matches snapshot (collapsed) 1`] = `
         Find answers to common questions about the template
       </p>
       <div
-        class="chakra-stack css-17b8f7l"
+        class="css-2hx4ml"
       >
         <div
-          class="css-xdq3z8"
+          class="chakra-accordion css-0"
         >
-          <button
-            class="chakra-button css-11b6k06"
-            type="button"
+          <div
+            class="chakra-accordion__item css-5cg5yx"
           >
-            <p
-              class="chakra-text css-0"
+            <h3>
+              <button
+                aria-controls="accordion-panel-_r_0_"
+                aria-expanded="false"
+                class="chakra-accordion__button css-8k3ay5"
+                data-index="0"
+                id="accordion-button-_r_0_"
+                type="button"
+              >
+                <div
+                  class="css-1eziwv"
+                >
+                  Is this template free?
+                </div>
+                <svg
+                  aria-hidden="true"
+                  class="chakra-icon chakra-accordion__icon css-186l2rg"
+                  focusable="false"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    d="M16.59 8.59L12 13.17 7.41 8.59 6 10l6 6 6-6z"
+                    fill="currentColor"
+                  />
+                </svg>
+              </button>
+            </h3>
+            <div
+              class="chakra-collapse"
+              style="overflow: hidden; display: none; opacity: 0; height: 0px;"
             >
-              Is this template free?
-            </p>
-            <span
-              class="css-9n57in"
+              <div
+                aria-labelledby="accordion-button-_r_0_"
+                class="chakra-accordion__panel css-ilqs5n"
+                id="accordion-panel-_r_0_"
+                role="region"
+              >
+                <p
+                  class="chakra-text css-1ie3vfq"
+                >
+                  Yes — a basic starter template is included. You can use it for any project at no cost.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div
+            class="chakra-accordion__item css-5cg5yx"
+          >
+            <h3>
+              <button
+                aria-controls="accordion-panel-_r_2_"
+                aria-expanded="false"
+                class="chakra-accordion__button css-8k3ay5"
+                data-index="1"
+                id="accordion-button-_r_2_"
+                type="button"
+              >
+                <div
+                  class="css-1eziwv"
+                >
+                  Which technologies are used?
+                </div>
+                <svg
+                  aria-hidden="true"
+                  class="chakra-icon chakra-accordion__icon css-186l2rg"
+                  focusable="false"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    d="M16.59 8.59L12 13.17 7.41 8.59 6 10l6 6 6-6z"
+                    fill="currentColor"
+                  />
+                </svg>
+              </button>
+            </h3>
+            <div
+              class="chakra-collapse"
+              style="overflow: hidden; display: none; opacity: 0; height: 0px;"
             >
-              ▼
-            </span>
-          </button>
+              <div
+                aria-labelledby="accordion-button-_r_2_"
+                class="chakra-accordion__panel css-ilqs5n"
+                id="accordion-panel-_r_2_"
+                role="region"
+              >
+                <p
+                  class="chakra-text css-1ie3vfq"
+                >
+                  Vite, React, TypeScript and Tailwind CSS. A modern, performant stack for building fast web apps.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div
+            class="chakra-accordion__item css-5cg5yx"
+          >
+            <h3>
+              <button
+                aria-controls="accordion-panel-_r_4_"
+                aria-expanded="false"
+                class="chakra-accordion__button css-8k3ay5"
+                data-index="2"
+                id="accordion-button-_r_4_"
+                type="button"
+              >
+                <div
+                  class="css-1eziwv"
+                >
+                  Can I customize the styles?
+                </div>
+                <svg
+                  aria-hidden="true"
+                  class="chakra-icon chakra-accordion__icon css-186l2rg"
+                  focusable="false"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    d="M16.59 8.59L12 13.17 7.41 8.59 6 10l6 6 6-6z"
+                    fill="currentColor"
+                  />
+                </svg>
+              </button>
+            </h3>
+            <div
+              class="chakra-collapse"
+              style="overflow: hidden; display: none; opacity: 0; height: 0px;"
+            >
+              <div
+                aria-labelledby="accordion-button-_r_4_"
+                class="chakra-accordion__panel css-ilqs5n"
+                id="accordion-panel-_r_4_"
+                role="region"
+              >
+                <p
+                  class="chakra-text css-1ie3vfq"
+                >
+                  Absolutely — Tailwind CSS and Chakra UI make customization easy. Change colors, fonts, and layouts with minimal effort.
+                </p>
+              </div>
+            </div>
+          </div>
         </div>
         <div
-          class="css-xdq3z8"
+          class="css-1u6rk7j"
         >
-          <button
-            class="chakra-button css-11b6k06"
-            type="button"
+          <img
+            alt="Frequently Asked Questions"
+            class="chakra-image css-hqyizk"
+            src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?q=80&w=800&auto=format&fit=crop"
+          />
+          <div
+            class="css-l93niw"
           >
+            <h4
+              class="chakra-heading css-q0s19m"
+            >
+              Still have questions?
+            </h4>
             <p
-              class="chakra-text css-0"
+              class="chakra-text css-lrpg11"
             >
-              Which technologies are used?
+              Can't find the answer you're looking for? Our support team is here to help.
             </p>
-            <span
-              class="css-9n57in"
+            <a
+              class="chakra-text css-15ax2is"
+              href="#contact"
             >
-              ▼
-            </span>
-          </button>
-        </div>
-        <div
-          class="css-xdq3z8"
-        >
-          <button
-            class="chakra-button css-11b6k06"
-            type="button"
-          >
-            <p
-              class="chakra-text css-0"
-            >
-              Can I customize the styles?
-            </p>
-            <span
-              class="css-9n57in"
-            >
-              ▼
-            </span>
-          </button>
+              Contact Support →
+            </a>
+          </div>
         </div>
       </div>
     </div>
