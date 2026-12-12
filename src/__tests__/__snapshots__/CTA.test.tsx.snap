@@ -3,7 +3,7 @@
 exports[`CTA - matches snapshot 1`] = `
 <div>
   <div
-    class="css-f3cs1y"
+    class="css-13hbmxi"
   >
     <div
       class="css-qe57yz"
@@ -12,54 +12,634 @@ exports[`CTA - matches snapshot 1`] = `
       class="css-pxpcka"
     />
     <div
-      class="css-pcoafh"
+      class="css-76lqgb"
     >
       <div
-        class="chakra-stack css-6vt6jy"
+        class="css-1iu91ny"
       >
         <div
-          class="chakra-stack css-o51fhk"
+          class="css-e29w7n"
         >
           <div
-            class="css-1tq00ko"
+            class="chakra-stack css-1rws8dx"
           >
-            🚀
+            <div
+              class="chakra-stack css-o51fhk"
+            >
+              <div
+                class="css-hlpsbw"
+              >
+                <svg
+                  fill="currentColor"
+                  height="1em"
+                  stroke="currentColor"
+                  stroke-width="0"
+                  viewBox="0 0 24 24"
+                  width="1em"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M4.99958 12.9999C4.99958 7.91198 7.90222 3.5636 11.9996 1.81799C16.0969 3.5636 18.9996 7.91198 18.9996 12.9999C18.9996 13.8229 18.9236 14.6264 18.779 15.4027L20.7194 17.2353C20.8845 17.3913 20.9238 17.6389 20.815 17.8383L18.3196 22.4133C18.1873 22.6557 17.8836 22.7451 17.6412 22.6128C17.5993 22.59 17.5608 22.5612 17.5271 22.5274L15.2925 20.2928C15.1049 20.1053 14.8506 19.9999 14.5854 19.9999H9.41379C9.14857 19.9999 8.89422 20.1053 8.70668 20.2928L6.47209 22.5274C6.27683 22.7227 5.96025 22.7227 5.76498 22.5274C5.73122 22.4937 5.70246 22.4552 5.67959 22.4133L3.18412 17.8383C3.07537 17.6389 3.11464 17.3913 3.27975 17.2353L5.22014 15.4027C5.07551 14.6264 4.99958 13.8229 4.99958 12.9999ZM6.47542 19.6957L7.29247 18.8786C7.85508 18.316 8.61814 17.9999 9.41379 17.9999H14.5854C15.381 17.9999 16.1441 18.316 16.7067 18.8786L17.5237 19.6957L18.5056 17.8955L17.4058 16.8568C16.9117 16.3901 16.6884 15.7045 16.8128 15.0364C16.9366 14.3722 16.9996 13.6911 16.9996 12.9999C16.9996 9.13037 15.0045 5.69965 11.9996 4.04033C8.99462 5.69965 6.99958 9.13037 6.99958 12.9999C6.99958 13.6911 7.06255 14.3722 7.18631 15.0364C7.31078 15.7045 7.08746 16.3901 6.59338 16.8568L5.49353 17.8955L6.47542 19.6957ZM11.9996 12.9999C10.895 12.9999 9.99958 12.1045 9.99958 10.9999C9.99958 9.89537 10.895 8.99994 11.9996 8.99994C13.1041 8.99994 13.9996 9.89537 13.9996 10.9999C13.9996 12.1045 13.1041 12.9999 11.9996 12.9999Z"
+                  />
+                </svg>
+              </div>
+              <h2
+                class="chakra-heading css-wf3e16"
+              >
+                Launch Your Project Today
+              </h2>
+              <p
+                class="chakra-text css-pq5rza"
+              >
+                Get started with our modern, production-ready template. No configuration needed. Everything is pre-configured and ready for customization.
+              </p>
+            </div>
+            <div
+              class="chakra-stack css-1mnzvz9"
+            >
+              <a
+                class="chakra-button css-unnkzp"
+                href="#pricing"
+              >
+                Get Started Now
+              </a>
+              <button
+                class="chakra-button css-1a7uq0s"
+                type="button"
+              >
+                See Reviews
+              </button>
+            </div>
+            <div
+              class="css-1kixd73"
+            >
+              <div
+                class="chakra-stack css-1wbokcc"
+              >
+                <svg
+                  fill="currentColor"
+                  height="1em"
+                  stroke="currentColor"
+                  stroke-width="0"
+                  viewBox="0 0 24 24"
+                  width="1em"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M14 4.4375C15.3462 4.4375 16.4375 3.34619 16.4375 2H17.5625C17.5625 3.34619 18.6538 4.4375 20 4.4375V5.5625C18.6538 5.5625 17.5625 6.65381 17.5625 8H16.4375C16.4375 6.65381 15.3462 5.5625 14 5.5625V4.4375ZM1 11C4.31371 11 7 8.31371 7 5H9C9 8.31371 11.6863 11 15 11V13C11.6863 13 9 15.6863 9 19H7C7 15.6863 4.31371 13 1 13V11ZM4.87601 12C6.18717 12.7276 7.27243 13.8128 8 15.124 8.72757 13.8128 9.81283 12.7276 11.124 12 9.81283 11.2724 8.72757 10.1872 8 8.87601 7.27243 10.1872 6.18717 11.2724 4.87601 12ZM17.25 14C17.25 15.7949 15.7949 17.25 14 17.25V18.75C15.7949 18.75 17.25 20.2051 17.25 22H18.75C18.75 20.2051 20.2051 18.75 22 18.75V17.25C20.2051 17.25 18.75 15.7949 18.75 14H17.25Z"
+                  />
+                </svg>
+                <p
+                  class="chakra-text css-0"
+                >
+                  Free to start • No credit card required • Deploy in minutes
+                </p>
+              </div>
+            </div>
           </div>
-          <h2
-            class="chakra-heading css-wf3e16"
-          >
-            Launch Your Project Today
-          </h2>
-          <p
-            class="chakra-text css-pq5rza"
-          >
-            Get started with our modern, production-ready template. No configuration needed. Everything is pre-configured and ready for customization.
-          </p>
         </div>
         <div
-          class="chakra-stack css-1mnzvz9"
+          class="css-e29w7n"
         >
-          <a
-            class="chakra-button css-1e1x7h6"
-            href="#pricing"
+          <div
+            class="chakra-stack css-14zbbiv"
           >
-            Get Started Now
-          </a>
-          <button
-            class="chakra-button css-rpttyk"
-            type="button"
-          >
-            View Pricing
-          </button>
-        </div>
-        <div
-          class="css-1kixd73"
-        >
-          <p
-            class="chakra-text css-1si7183"
-          >
-            ✨ Free to start • No credit card required • Deploy in minutes
-          </p>
+            <div
+              class="chakra-stack css-5rg5xp"
+            >
+              <h2
+                class="chakra-heading css-wf3e16"
+              >
+                Trusted by Developers
+              </h2>
+              <p
+                class="chakra-text css-pq5rza"
+              >
+                See what our customers have to say about their experience
+              </p>
+            </div>
+            <div
+              class="css-ho89bm"
+            >
+              <div
+                class="css-pohvct"
+              >
+                <div
+                  class="chakra-stack css-1cggwyz"
+                >
+                  <div
+                    class="css-193m7l6"
+                  >
+                    <span
+                      class="chakra-avatar css-zwjewp"
+                    >
+                      <div
+                        aria-label="Sarah Johnson"
+                        class="chakra-avatar__initials css-1ebyn6"
+                        role="img"
+                      >
+                        SJ
+                      </div>
+                    </span>
+                    <div
+                      class="css-0"
+                    >
+                      <p
+                        class="chakra-text css-16n2quf"
+                      >
+                        Sarah Johnson
+                      </p>
+                      <p
+                        class="chakra-text css-v6an7d"
+                      >
+                        Product Manager
+                      </p>
+                    </div>
+                  </div>
+                  <div
+                    class="chakra-stack css-fqllj7"
+                  >
+                    <svg
+                      class="chakra-icon css-ana15g"
+                      fill="currentColor"
+                      focusable="false"
+                      height="1em"
+                      stroke="currentColor"
+                      stroke-width="0"
+                      viewBox="0 0 24 24"
+                      width="1em"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <path
+                        d="M12.0006 18.26L4.94715 22.2082L6.52248 14.2799L0.587891 8.7918L8.61493 7.84006L12.0006 0.5L15.3862 7.84006L23.4132 8.7918L17.4787 14.2799L19.054 22.2082L12.0006 18.26Z"
+                      />
+                    </svg>
+                    <svg
+                      class="chakra-icon css-ana15g"
+                      fill="currentColor"
+                      focusable="false"
+                      height="1em"
+                      stroke="currentColor"
+                      stroke-width="0"
+                      viewBox="0 0 24 24"
+                      width="1em"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <path
+                        d="M12.0006 18.26L4.94715 22.2082L6.52248 14.2799L0.587891 8.7918L8.61493 7.84006L12.0006 0.5L15.3862 7.84006L23.4132 8.7918L17.4787 14.2799L19.054 22.2082L12.0006 18.26Z"
+                      />
+                    </svg>
+                    <svg
+                      class="chakra-icon css-ana15g"
+                      fill="currentColor"
+                      focusable="false"
+                      height="1em"
+                      stroke="currentColor"
+                      stroke-width="0"
+                      viewBox="0 0 24 24"
+                      width="1em"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <path
+                        d="M12.0006 18.26L4.94715 22.2082L6.52248 14.2799L0.587891 8.7918L8.61493 7.84006L12.0006 0.5L15.3862 7.84006L23.4132 8.7918L17.4787 14.2799L19.054 22.2082L12.0006 18.26Z"
+                      />
+                    </svg>
+                    <svg
+                      class="chakra-icon css-ana15g"
+                      fill="currentColor"
+                      focusable="false"
+                      height="1em"
+                      stroke="currentColor"
+                      stroke-width="0"
+                      viewBox="0 0 24 24"
+                      width="1em"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <path
+                        d="M12.0006 18.26L4.94715 22.2082L6.52248 14.2799L0.587891 8.7918L8.61493 7.84006L12.0006 0.5L15.3862 7.84006L23.4132 8.7918L17.4787 14.2799L19.054 22.2082L12.0006 18.26Z"
+                      />
+                    </svg>
+                    <svg
+                      class="chakra-icon css-ana15g"
+                      fill="currentColor"
+                      focusable="false"
+                      height="1em"
+                      stroke="currentColor"
+                      stroke-width="0"
+                      viewBox="0 0 24 24"
+                      width="1em"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <path
+                        d="M12.0006 18.26L4.94715 22.2082L6.52248 14.2799L0.587891 8.7918L8.61493 7.84006L12.0006 0.5L15.3862 7.84006L23.4132 8.7918L17.4787 14.2799L19.054 22.2082L12.0006 18.26Z"
+                      />
+                    </svg>
+                  </div>
+                  <p
+                    class="chakra-text css-1gq7uls"
+                  >
+                    "
+                    This template saved us weeks of development time. The code quality is exceptional and the design is beautiful out of the box.
+                    "
+                  </p>
+                </div>
+              </div>
+              <div
+                class="css-pohvct"
+              >
+                <div
+                  class="chakra-stack css-1cggwyz"
+                >
+                  <div
+                    class="css-193m7l6"
+                  >
+                    <span
+                      class="chakra-avatar css-1xr395d"
+                    >
+                      <div
+                        aria-label="Michael Chen"
+                        class="chakra-avatar__initials css-1ebyn6"
+                        role="img"
+                      >
+                        MC
+                      </div>
+                    </span>
+                    <div
+                      class="css-0"
+                    >
+                      <p
+                        class="chakra-text css-16n2quf"
+                      >
+                        Michael Chen
+                      </p>
+                      <p
+                        class="chakra-text css-v6an7d"
+                      >
+                        Startup Founder
+                      </p>
+                    </div>
+                  </div>
+                  <div
+                    class="chakra-stack css-fqllj7"
+                  >
+                    <svg
+                      class="chakra-icon css-ana15g"
+                      fill="currentColor"
+                      focusable="false"
+                      height="1em"
+                      stroke="currentColor"
+                      stroke-width="0"
+                      viewBox="0 0 24 24"
+                      width="1em"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <path
+                        d="M12.0006 18.26L4.94715 22.2082L6.52248 14.2799L0.587891 8.7918L8.61493 7.84006L12.0006 0.5L15.3862 7.84006L23.4132 8.7918L17.4787 14.2799L19.054 22.2082L12.0006 18.26Z"
+                      />
+                    </svg>
+                    <svg
+                      class="chakra-icon css-ana15g"
+                      fill="currentColor"
+                      focusable="false"
+                      height="1em"
+                      stroke="currentColor"
+                      stroke-width="0"
+                      viewBox="0 0 24 24"
+                      width="1em"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <path
+                        d="M12.0006 18.26L4.94715 22.2082L6.52248 14.2799L0.587891 8.7918L8.61493 7.84006L12.0006 0.5L15.3862 7.84006L23.4132 8.7918L17.4787 14.2799L19.054 22.2082L12.0006 18.26Z"
+                      />
+                    </svg>
+                    <svg
+                      class="chakra-icon css-ana15g"
+                      fill="currentColor"
+                      focusable="false"
+                      height="1em"
+                      stroke="currentColor"
+                      stroke-width="0"
+                      viewBox="0 0 24 24"
+                      width="1em"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <path
+                        d="M12.0006 18.26L4.94715 22.2082L6.52248 14.2799L0.587891 8.7918L8.61493 7.84006L12.0006 0.5L15.3862 7.84006L23.4132 8.7918L17.4787 14.2799L19.054 22.2082L12.0006 18.26Z"
+                      />
+                    </svg>
+                    <svg
+                      class="chakra-icon css-ana15g"
+                      fill="currentColor"
+                      focusable="false"
+                      height="1em"
+                      stroke="currentColor"
+                      stroke-width="0"
+                      viewBox="0 0 24 24"
+                      width="1em"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <path
+                        d="M12.0006 18.26L4.94715 22.2082L6.52248 14.2799L0.587891 8.7918L8.61493 7.84006L12.0006 0.5L15.3862 7.84006L23.4132 8.7918L17.4787 14.2799L19.054 22.2082L12.0006 18.26Z"
+                      />
+                    </svg>
+                    <svg
+                      class="chakra-icon css-ana15g"
+                      fill="currentColor"
+                      focusable="false"
+                      height="1em"
+                      stroke="currentColor"
+                      stroke-width="0"
+                      viewBox="0 0 24 24"
+                      width="1em"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <path
+                        d="M12.0006 18.26L4.94715 22.2082L6.52248 14.2799L0.587891 8.7918L8.61493 7.84006L12.0006 0.5L15.3862 7.84006L23.4132 8.7918L17.4787 14.2799L19.054 22.2082L12.0006 18.26Z"
+                      />
+                    </svg>
+                  </div>
+                  <p
+                    class="chakra-text css-1gq7uls"
+                  >
+                    "
+                    Best landing page template I've used. The built-in features like contact forms and newsletter subscription are exactly what we needed.
+                    "
+                  </p>
+                </div>
+              </div>
+              <div
+                class="css-pohvct"
+              >
+                <div
+                  class="chakra-stack css-1cggwyz"
+                >
+                  <div
+                    class="css-193m7l6"
+                  >
+                    <span
+                      class="chakra-avatar css-1hmgvm1"
+                    >
+                      <div
+                        aria-label="Emily Rodriguez"
+                        class="chakra-avatar__initials css-1ebyn6"
+                        role="img"
+                      >
+                        ER
+                      </div>
+                    </span>
+                    <div
+                      class="css-0"
+                    >
+                      <p
+                        class="chakra-text css-16n2quf"
+                      >
+                        Emily Rodriguez
+                      </p>
+                      <p
+                        class="chakra-text css-v6an7d"
+                      >
+                        Marketing Director
+                      </p>
+                    </div>
+                  </div>
+                  <div
+                    class="chakra-stack css-fqllj7"
+                  >
+                    <svg
+                      class="chakra-icon css-ana15g"
+                      fill="currentColor"
+                      focusable="false"
+                      height="1em"
+                      stroke="currentColor"
+                      stroke-width="0"
+                      viewBox="0 0 24 24"
+                      width="1em"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <path
+                        d="M12.0006 18.26L4.94715 22.2082L6.52248 14.2799L0.587891 8.7918L8.61493 7.84006L12.0006 0.5L15.3862 7.84006L23.4132 8.7918L17.4787 14.2799L19.054 22.2082L12.0006 18.26Z"
+                      />
+                    </svg>
+                    <svg
+                      class="chakra-icon css-ana15g"
+                      fill="currentColor"
+                      focusable="false"
+                      height="1em"
+                      stroke="currentColor"
+                      stroke-width="0"
+                      viewBox="0 0 24 24"
+                      width="1em"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <path
+                        d="M12.0006 18.26L4.94715 22.2082L6.52248 14.2799L0.587891 8.7918L8.61493 7.84006L12.0006 0.5L15.3862 7.84006L23.4132 8.7918L17.4787 14.2799L19.054 22.2082L12.0006 18.26Z"
+                      />
+                    </svg>
+                    <svg
+                      class="chakra-icon css-ana15g"
+                      fill="currentColor"
+                      focusable="false"
+                      height="1em"
+                      stroke="currentColor"
+                      stroke-width="0"
+                      viewBox="0 0 24 24"
+                      width="1em"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <path
+                        d="M12.0006 18.26L4.94715 22.2082L6.52248 14.2799L0.587891 8.7918L8.61493 7.84006L12.0006 0.5L15.3862 7.84006L23.4132 8.7918L17.4787 14.2799L19.054 22.2082L12.0006 18.26Z"
+                      />
+                    </svg>
+                    <svg
+                      class="chakra-icon css-ana15g"
+                      fill="currentColor"
+                      focusable="false"
+                      height="1em"
+                      stroke="currentColor"
+                      stroke-width="0"
+                      viewBox="0 0 24 24"
+                      width="1em"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <path
+                        d="M12.0006 18.26L4.94715 22.2082L6.52248 14.2799L0.587891 8.7918L8.61493 7.84006L12.0006 0.5L15.3862 7.84006L23.4132 8.7918L17.4787 14.2799L19.054 22.2082L12.0006 18.26Z"
+                      />
+                    </svg>
+                    <svg
+                      class="chakra-icon css-ana15g"
+                      fill="currentColor"
+                      focusable="false"
+                      height="1em"
+                      stroke="currentColor"
+                      stroke-width="0"
+                      viewBox="0 0 24 24"
+                      width="1em"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <path
+                        d="M12.0006 18.26L4.94715 22.2082L6.52248 14.2799L0.587891 8.7918L8.61493 7.84006L12.0006 0.5L15.3862 7.84006L23.4132 8.7918L17.4787 14.2799L19.054 22.2082L12.0006 18.26Z"
+                      />
+                    </svg>
+                  </div>
+                  <p
+                    class="chakra-text css-1gq7uls"
+                  >
+                    "
+                    Incredible attention to detail. The responsive design works flawlessly across all devices and the animations are smooth and professional.
+                    "
+                  </p>
+                </div>
+              </div>
+              <div
+                class="css-pohvct"
+              >
+                <div
+                  class="chakra-stack css-1cggwyz"
+                >
+                  <div
+                    class="css-193m7l6"
+                  >
+                    <span
+                      class="chakra-avatar css-11g499d"
+                    >
+                      <div
+                        aria-label="David Kim"
+                        class="chakra-avatar__initials css-1ebyn6"
+                        role="img"
+                      >
+                        DK
+                      </div>
+                    </span>
+                    <div
+                      class="css-0"
+                    >
+                      <p
+                        class="chakra-text css-16n2quf"
+                      >
+                        David Kim
+                      </p>
+                      <p
+                        class="chakra-text css-v6an7d"
+                      >
+                        Lead Developer
+                      </p>
+                    </div>
+                  </div>
+                  <div
+                    class="chakra-stack css-fqllj7"
+                  >
+                    <svg
+                      class="chakra-icon css-ana15g"
+                      fill="currentColor"
+                      focusable="false"
+                      height="1em"
+                      stroke="currentColor"
+                      stroke-width="0"
+                      viewBox="0 0 24 24"
+                      width="1em"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <path
+                        d="M12.0006 18.26L4.94715 22.2082L6.52248 14.2799L0.587891 8.7918L8.61493 7.84006L12.0006 0.5L15.3862 7.84006L23.4132 8.7918L17.4787 14.2799L19.054 22.2082L12.0006 18.26Z"
+                      />
+                    </svg>
+                    <svg
+                      class="chakra-icon css-ana15g"
+                      fill="currentColor"
+                      focusable="false"
+                      height="1em"
+                      stroke="currentColor"
+                      stroke-width="0"
+                      viewBox="0 0 24 24"
+                      width="1em"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <path
+                        d="M12.0006 18.26L4.94715 22.2082L6.52248 14.2799L0.587891 8.7918L8.61493 7.84006L12.0006 0.5L15.3862 7.84006L23.4132 8.7918L17.4787 14.2799L19.054 22.2082L12.0006 18.26Z"
+                      />
+                    </svg>
+                    <svg
+                      class="chakra-icon css-ana15g"
+                      fill="currentColor"
+                      focusable="false"
+                      height="1em"
+                      stroke="currentColor"
+                      stroke-width="0"
+                      viewBox="0 0 24 24"
+                      width="1em"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <path
+                        d="M12.0006 18.26L4.94715 22.2082L6.52248 14.2799L0.587891 8.7918L8.61493 7.84006L12.0006 0.5L15.3862 7.84006L23.4132 8.7918L17.4787 14.2799L19.054 22.2082L12.0006 18.26Z"
+                      />
+                    </svg>
+                    <svg
+                      class="chakra-icon css-ana15g"
+                      fill="currentColor"
+                      focusable="false"
+                      height="1em"
+                      stroke="currentColor"
+                      stroke-width="0"
+                      viewBox="0 0 24 24"
+                      width="1em"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <path
+                        d="M12.0006 18.26L4.94715 22.2082L6.52248 14.2799L0.587891 8.7918L8.61493 7.84006L12.0006 0.5L15.3862 7.84006L23.4132 8.7918L17.4787 14.2799L19.054 22.2082L12.0006 18.26Z"
+                      />
+                    </svg>
+                    <svg
+                      class="chakra-icon css-ana15g"
+                      fill="currentColor"
+                      focusable="false"
+                      height="1em"
+                      stroke="currentColor"
+                      stroke-width="0"
+                      viewBox="0 0 24 24"
+                      width="1em"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <path
+                        d="M12.0006 18.26L4.94715 22.2082L6.52248 14.2799L0.587891 8.7918L8.61493 7.84006L12.0006 0.5L15.3862 7.84006L23.4132 8.7918L17.4787 14.2799L19.054 22.2082L12.0006 18.26Z"
+                      />
+                    </svg>
+                  </div>
+                  <p
+                    class="chakra-text css-1gq7uls"
+                  >
+                    "
+                    Clean, well-structured code with TypeScript support. Easy to customize and extend. Highly recommend for any project.
+                    "
+                  </p>
+                </div>
+              </div>
+            </div>
+            <button
+              class="chakra-button css-1vqytt7"
+              type="button"
+            >
+              <span
+                class="chakra-button__icon css-1wh2kri"
+              >
+                <svg
+                  aria-hidden="true"
+                  fill="currentColor"
+                  focusable="false"
+                  height="1em"
+                  stroke="currentColor"
+                  stroke-width="0"
+                  viewBox="0 0 24 24"
+                  width="1em"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M7.82843 10.9999H20V12.9999H7.82843L13.1924 18.3638L11.7782 19.778L4 11.9999L11.7782 4.22168L13.1924 5.63589L7.82843 10.9999Z"
+                  />
+                </svg>
+              </span>
+              Back to CTA
+            </button>
+          </div>
         </div>
       </div>
     </div>
