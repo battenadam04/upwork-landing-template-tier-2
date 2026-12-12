@@ -49,7 +49,7 @@ const Footer: React.FC = () => {
       });
 
       setEmail('');
-    } catch (error) {
+    } catch {
       toast({
         title: 'Error',
         description: 'Failed to subscribe. Please try again later.',
